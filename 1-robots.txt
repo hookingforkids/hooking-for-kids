@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hookingforkids.github.io/hooking-for-kids/sitemap.xml
